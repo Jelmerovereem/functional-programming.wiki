@@ -1,0 +1,7 @@
+For this assignment, I had to examine/research the [datasets](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official) from the RDW(Netherlands Vehicle Authority).
+
+After browsing through the 37 dataset's descriptions I choose to dive deeper into the [_Open Data Parkeren: GEBIED_](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg) dataset.
+
+This dataset presents the different types of parking facilities. Like parking garages, paid spots, parking with a permit, etc.
+
+First I opened this dataset into a visualizer: 
