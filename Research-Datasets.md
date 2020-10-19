@@ -5,4 +5,9 @@ After browsing through the 37 dataset's descriptions I choose to dive deeper int
 This dataset presents the different types of parking facilities. Like parking garages, paid spots, parking with a permit, etc.
 
 First I opened this dataset into a visualizer:
+
 [[images/visualisation_dropdown.jpg]]
+
+It opened the dataset directly into Plot.ly:
+
+[[images/opened_plotly.jpg]]
