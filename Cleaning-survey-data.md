@@ -80,6 +80,13 @@ These are some of the ways the coordinates were formatted:
 
 I wanted all the coordinates to be formatted like this: 52.228947, 5.230462 (lat, long)
 
+First I have to check on empty entries and change these to a default coordinate:
+```js
+if (coordinate === "") { // if entry is empty
+	coordinate = "0.0000000, 0.0000000";
+}
+```
+
 I started with option 1[DMS](http://gsp.humboldt.edu/OLM/Lessons/GIS/01%20SphericalCoordinates/Reporting_Geographic_Coordinates.html):
 
 ```js
