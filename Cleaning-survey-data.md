@@ -87,7 +87,12 @@ if (coordinate === "") { // if entry is empty
 }
 ```
 
-I started with option 1[DMS](http://gsp.humboldt.edu/OLM/Lessons/GIS/01%20SphericalCoordinates/Reporting_Geographic_Coordinates.html):
+I started with option 1[DMS](http://gsp.humboldt.edu/OLM/Lessons/GIS/01%20SphericalCoordinates/Reporting_Geographic_Coordinates.html)
+
+
+I did not know how DMS coordinates worked, so I've bravely [googled it](https://www.latlong.net/degrees-minutes-seconds-to-decimal-degrees)🥇 
+
+_"Yes, yes, alright show me the codeeeee"_:
 
 ```js
 if (coordinate.includes(`°`) && coordinate.includes(`"`)) {} // if the coordinate includes the degree symbol and includes a quotation mark, it is option 1
@@ -149,3 +154,8 @@ if (/['"°NE()a-zA-Z]/.test(coordinate)) { // check with regEx if there are entr
 	coordinate = "0.0000000, 0.0000000"; // change these to this default coordinate
 }
 ```
+
+## Sources
+1. [https://nodejs.org/en/](https://nodejs.org/en/)
+2. [https://www.npmjs.com/package/express](https://www.npmjs.com/package/express)
+3. [https://www.latlong.net/degrees-minutes-seconds-to-decimal-degrees](https://www.latlong.net/degrees-minutes-seconds-to-decimal-degrees)
