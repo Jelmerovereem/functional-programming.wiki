@@ -35,7 +35,7 @@ I think that the parking **garages** in general are more expensive.💸
 
 ### Subquestions
 Down below I've written some research questions I can explore for creating a data visualization.  
-To answer the main theme question I first need some subquestions, I need research questions [1](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#1-are-the-city-parking-spots-payment-methods-more-modern-than-outside-the-city), [4](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#4-are-parking-spots-with-a-bigger-capacity-more-expensive-or-paid) and [5](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#5-where-is-the-cheapest-parking-spot-especially-for-your-car) to get to translate this data into a data visualization which will answer my main question.
+To answer the main theme question I first need some subquestions, I need research questions [1](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions#1-are-the-city-parking-spots-payment-methods-more-modern-than-outside-the-city), [4](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions#4-are-parking-spots-with-a-bigger-capacity-more-expensive-or-paid) and [5](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions#5-where-is-the-cheapest-parking-spot-especially-for-your-car) to get to translate this data into a data visualization which will answer my main question.
 
 1. What payment methods are out there?  
    _My assumption is that how closer you get to the city the payment method transfers to more digital than cash.💳_
