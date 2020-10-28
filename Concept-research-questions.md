@@ -1,9 +1,14 @@
 ## Concept / research questions
 
 ### Concept
-The concept/theme for this data visualization is **the car in the city**.  
+The concept/theme for this data visualization is **the best way to park your car in the city**.  
 ![Car picture](https://user-images.githubusercontent.com/58043913/97427209-8c5ede80-1914-11eb-87e5-995beecd0171.jpg)  
 <span>_Photo by <a href="https://unsplash.com/@ev25?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Evgeny Tchebotarev</a> on <a href="https://unsplash.com/s/photos/car?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>_</span>
+
+#### Mind map
+First, my support group and I created a mind map on a miro board to map out our thoughts and insights on this concept/theme.  
+![Mind map](https://user-images.githubusercontent.com/58043913/97433751-4ad33100-191e-11eb-8558-8f660c0720ef.jpg)  
+[_Mind map source_](https://miro.com/app/board/o9J_khFm0ts=/)
 
 The stakeholders in this concept/theme are:
 * automobilists
