@@ -1,7 +1,7 @@
 ## Concept / research questions
 
 ### Concept
-The concept for this data visualization is **the car in the city**.  
+The concept/theme for this data visualization is **the car in the city**.  
 ![Car picture](https://user-images.githubusercontent.com/58043913/97427209-8c5ede80-1914-11eb-87e5-995beecd0171.jpg)  
 <span>_Photo by <a href="https://unsplash.com/@ev25?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Evgeny Tchebotarev</a> on <a href="https://unsplash.com/s/photos/car?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>_</span>
 
