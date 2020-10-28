@@ -18,7 +18,7 @@
 
 3. Do residents have more nuisance because of parking spots?
    1. I need multiple datasets for this:
-      1. _A dataset with the nuisance that residents experience, maybe at [CBS Open data](https://www.cbs.nl/nl-nl/onze-diensten/open-data)_
+      1. _Dataset with the nuisance that residents experience, maybe at [CBS Open data](https://www.cbs.nl/nl-nl/onze-diensten/open-data)_
          1. _Location (GeoData)_
          1. _Nuisance grade_
       1. [_Open Data Parkeren: GEOMETRIE GEBIED_](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7) for the location of the parking spots
@@ -52,14 +52,14 @@
          1. AreaManagerId
          1. AreaId
          1. MaximumVehicleHeight
-      1. _A dataset with cars and their height_
+      1. _Dataset with cars and their height_
          1. _Car height_
 
 ***
 
 6. Do residents have more nuisance because of busy (car)roads?
    1. I need multiple datasets:
-      1. _A dataset with the nuisance that residents experience, maybe at [CBS Open data](https://www.cbs.nl/nl-nl/onze-diensten/open-data)_
+      1. _Dataset with the nuisance that residents experience, maybe at [CBS Open data](https://www.cbs.nl/nl-nl/onze-diensten/open-data)_
          1. _Location / name_
          1. _GeoData_
          1. _Nuisance grade_
