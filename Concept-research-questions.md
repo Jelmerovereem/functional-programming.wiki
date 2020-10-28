@@ -24,9 +24,22 @@ The stakeholders in this concept/theme are:
 ### Main theme question
 _What is the easiest and cheapest way to park in the city throughout the Netherlands?_
 
+**My assumption**  
+I think the easiest and cheapest places to park are these wide-open parking spots in the middle of nowhere.  
+The real challenge comes when you approach a (big) city. I assume how deeper into the city how more expensive the parking spots are.  
+I think that the parking **garages** in general are more expensive.💸  
+![parking lot](https://user-images.githubusercontent.com/58043913/97431690-0c884280-191b-11eb-872d-f2d2c624c91c.jpg)
+
 ### Subquestions
 Down below I've written some research questions I can explore for creating a data visualization.  
 To answer the main theme question I first need some subquestions, I need research questions [1](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#1-are-the-city-parking-spots-payment-methods-more-modern-than-outside-the-city), [4](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#4-are-parking-spots-with-a-bigger-capacity-more-expensive-or-paid) and [5](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#5-where-is-the-cheapest-parking-spot-especially-for-your-car) to get to translate this data into a data visualization which will answer my main question.
+
+1. What payment methods are out there?  
+   _My assumption is that how closer you get to the city the payment method transfers to more digital than cash.💳_
+2. Are parking spots with a bigger capacity more expensive?  
+   _My assumption is that the capacity won't have much impact on the price. Security or the like are more likely to have an impact on the price._
+3. Where is the cheapest parking spot for your car?  
+   _This depends on how wide and high the car is. I assume that how wider and higher your car is, how harder it is to find a parking spot that is cheap._
 ***
 
 
