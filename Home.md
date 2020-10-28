@@ -12,4 +12,6 @@ After researching the RDW datasets, we were instructed to 'clean' and investigat
 Read all about that on the [Cleaning survey data page](https://github.com/Jelmerovereem/functional-programming/wiki/Cleaning-survey-data)!📖
 
 ## Week 2
-This week we began with writing down your research question(s). []()
+This week we began with writing down your research questions and coming up with a concept.
+
+[Concept page](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions)
