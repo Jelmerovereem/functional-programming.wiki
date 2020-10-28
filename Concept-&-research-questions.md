@@ -1,5 +1,3 @@
-## Concept / research questions
-
 ### Concept
 The concept/theme for this data visualization is **the best way to park your car in the city**.  
 ![Car picture](https://user-images.githubusercontent.com/58043913/97427209-8c5ede80-1914-11eb-87e5-995beecd0171.jpg)  
