@@ -100,3 +100,6 @@ To answer the main theme question I first need some subquestions, I need researc
          1. _Road id/name_
          1. _Business_
          1. _GeoData_
+
+## Sources
+1. [Car photo](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-research-questions#concept): [https://unsplash.com/photos/aiwuLjLPFnU](https://unsplash.com/photos/aiwuLjLPFnU)
