@@ -4,6 +4,7 @@
 * [Researching datasets](https://github.com/Jelmerovereem/functional-programming/wiki/Research-Datasets)
 * [Cleaning up survey data](https://github.com/Jelmerovereem/functional-programming/wiki/Cleaning-survey-data)
 * [Concept and research questions](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions)
+* [Static visualization d3.js](https://github.com/Jelmerovereem/functional-programming/wiki/Creating-static-visualization-with-d3.js)
 
 ## 📅 Log
 * [Log](https://github.com/Jelmerovereem/functional-programming/wiki/Log)
