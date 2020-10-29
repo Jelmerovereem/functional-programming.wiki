@@ -6,7 +6,7 @@
 * [Concept and research questions](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions)
 
 ## 📅 Log
-* [Log]()
+* [Log](https://github.com/Jelmerovereem/functional-programming/wiki/Log)
 
 ## ℹ️ Sources
 * [Source page]()
