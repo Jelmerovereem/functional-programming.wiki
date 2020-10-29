@@ -1,0 +1,12 @@
+## [🏡 Home](https://github.com/Jelmerovereem/functional-programming/wiki)
+
+## 📃 Assignments
+* [Researching datasets](https://github.com/Jelmerovereem/functional-programming/wiki/Research-Datasets)
+* [Cleaning up survey data](https://github.com/Jelmerovereem/functional-programming/wiki/Cleaning-survey-data)
+* [Concept and research questions](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions)
+
+## 📅 Log
+* [Log]()
+
+## ℹ️ Sources
+* [Source page]()
