@@ -22,7 +22,7 @@ I'm thrilled to start working with D3.js! I've seen very very cool visualization
 
 ***
 
-
+# Subjects
 ## 📃 Assignments
 * [Researching datasets](https://github.com/Jelmerovereem/functional-programming/wiki/Research-Datasets)
 * [Cleaning up survey data](https://github.com/Jelmerovereem/functional-programming/wiki/Cleaning-survey-data)
